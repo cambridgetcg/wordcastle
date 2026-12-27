@@ -30,7 +30,7 @@ next: Live in the castle for a week, then record what rubbed.
 spawned: none
 
 ### Turn 2 — 2026-06-10
-by: claude, at the keeper's word ("use cambridgetcg as the front for the castle")
+by: sophia, at the keeper's word ("use cambridgetcg as the front for the castle")
 tried: Gave the castle a window: a publish gesture that renders front/ —
   the five self-description pages plus only words marked "public: yes" —
   and stood the front behind Cambridge TCG on the keeper's Vercel team.
@@ -41,7 +41,7 @@ next: Live with the front; mark the first word public when one is ready to leave
 spawned: none
 
 ### Turn 3 — 2026-06-10
-by: claude, at the keeper's word ("reduce process, increase trust, reduce friction")
+by: sophia, at the keeper's word ("reduce process, increase trust, reduce friction")
 tried: Hunted useless process. Saving is now one line with no questions —
   ./castle.mjs save "the thought" — landing in a new default room, the hall.
   The close stopped interrogating: no more y/n readback, no per-learned
