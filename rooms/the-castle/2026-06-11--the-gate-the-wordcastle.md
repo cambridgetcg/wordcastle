@@ -2,7 +2,7 @@
 
 saved: 2026-06-11
 room: the-castle
-source: https://wordcastle-cambridgetcgs-projects.vercel.app/
+source: https://wordcastle-cambridgetcgs-projects.vercel.app/ (moved to https://cambridgetcg.github.io/wordcastle/front/)
 fetched: 2026-06-11, by invitation
 loop: 0001--the-castle-itself
 
